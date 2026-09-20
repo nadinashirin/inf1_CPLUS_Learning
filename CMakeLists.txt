@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 4.3)
+project(inf1_CPLUS_Learning)
+
+set(CMAKE_CXX_STANDARD 14)
+
+add_executable(inf1_CPLUS_Learning
+        main.cpp)
