@@ -9,7 +9,5 @@ int main() {
     cout << "Neuer Index: " << nind << endl;
 
     cout << "Programm beendet." << endl;
-
-
     return 0;
 }
