@@ -4,4 +4,7 @@ project(inf1_CPLUS_Learning)
 set(CMAKE_CXX_STANDARD 14)
 
 add_executable(inf1_CPLUS_Learning
-        main.cpp)
+        main.cpp
+        students/student.cpp
+        students/student.h
+        students/student.h)
