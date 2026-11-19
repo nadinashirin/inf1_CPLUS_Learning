@@ -4,6 +4,7 @@
 
 int main() {
 
+    // student class
     student s("Meier", "Anna", 20);
 
     std::cout << s.get_name() << "\n";
