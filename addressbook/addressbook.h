@@ -1,0 +1,39 @@
+//
+// Created by Nadina Amsler on 21.11.2026.
+//
+
+#ifndef INF1_CPLUS_LEARNING_ADDRESSBOOK_H
+#define INF1_CPLUS_LEARNING_ADDRESSBOOK_H
+#include <string>
+#include <iostream>
+
+// Klasse für das Addressbuch - Bauplan um objekte zu erstellen
+class addressbook {
+    public:
+    // Konstruktor
+    addressbook (
+        std::string name,
+        std::string lastname,
+        std::string email,
+        std::string stname,
+        int housenumber);
+
+    // Memberfunktionen dürfen von aussen drauf zugreiffen
+    std::string getname() const;
+    std::string getlastname() const;
+    std::string getemail() const;
+    std::string getstname() const;
+    int gethousenumber() const;
+
+    private:
+    // sind nicht direkt ovn aussen zugreiffbar oder veränderbar
+    std::string name_;
+    std::string lastname_;
+    std::string email_;
+    std::string stname_;
+    int housenumber_;
+
+};
+
+
+#endif //INF1_CPLUS_LEARNING_ADDRESSBOOK_H
