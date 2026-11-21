@@ -3,6 +3,7 @@
 #include "students/student.h"
 #include "addressbook/addressbook.h"
 
+
 int main() {
 
     /* student class
@@ -16,7 +17,7 @@ int main() {
 
     // addressbook
     // objekt
-    addressbook p1("Mueller", "Hans", "email", "strasse", 1);
+    addressbook p1("Mueller", "Hans", "Mueller.Hans@email.com", "strasse", 1);
     // ausgabe mit der Objekt print Funktion
     p1.print();
 

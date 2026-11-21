@@ -13,7 +13,7 @@ class addressbook {
     // Konstruktor
     addressbook (
         std::string name,
-        std::string lastname,
+        std::string firstname,
         std::string email,
         std::string stname,
         int housenumber);
@@ -23,7 +23,7 @@ class addressbook {
     // Memberfunktionen dürfen von aussen drauf zugreiffen
     // const - nur kontorlliert aber nich tverändert
     std::string getname() const;
-    std::string getlastname() const;
+    std::string getfirstname() const;
     std::string getemail() const;
     std::string getstname() const;
     int gethousenumber() const;
@@ -31,7 +31,7 @@ class addressbook {
     private:
     // sind nicht direkt ovn aussen zugreiffbar oder veränderbar
     std::string name_;
-    std::string lastname_;
+    std::string firstname_;
     std::string email_;
     std::string stname_;
     int housenumber_;
