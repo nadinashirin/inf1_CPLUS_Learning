@@ -18,7 +18,10 @@ class addressbook {
         std::string stname,
         int housenumber);
 
+    void print() const;
+
     // Memberfunktionen dürfen von aussen drauf zugreiffen
+    // const - nur kontorlliert aber nich tverändert
     std::string getname() const;
     std::string getlastname() const;
     std::string getemail() const;
@@ -32,6 +35,10 @@ class addressbook {
     std::string email_;
     std::string stname_;
     int housenumber_;
+
+    // is email valid
+
+    bool emailvalid() const;
 
 };
 
