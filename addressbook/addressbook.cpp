@@ -45,7 +45,8 @@ void addressbook::print() const {
     << firstname_ << ", "
     << email_ << ", "
     << stname_ << ", "
-    << housenumber_;
+    << housenumber_
+    << "\n";
 
 }
 
