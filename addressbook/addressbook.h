@@ -10,7 +10,7 @@
 // Klasse für das Addressbuch - Bauplan um objekte zu erstellen
 class addressbook {
     public:
-    // Konstruktor
+    // Konstruktor - welche informationen zur erstellung eines objektes
     addressbook (
         std::string name,
         std::string firstname,

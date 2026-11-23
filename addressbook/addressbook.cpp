@@ -3,7 +3,8 @@
 #include <utility>
 #include <regex>
 
-// Konstruktor !!
+// definieren etwas, das zur Klasse addressbook gehört.
+// (zweite) addressbook ist der Name des Konstruktor
 addressbook::addressbook(
     std::string name,
     std::string firstname,
@@ -12,12 +13,14 @@ addressbook::addressbook(
     int housenumber
     )
 
-    : name_(std::move(name)),
+// initialisierungsliste
+    : name_(std::move(name)), // move um keine kopie zu machen und unnötig speicher zu verbrauchen
     firstname_(std::move(firstname)),
     email_(std::move(email)),
     stname_(std::move(stname)),
     housenumber_(housenumber) {
 
+    // Konsturktorkörper
     // validierung einer korrekten eingabe
     // direkte überprüfung der Hausnummer (übersichtlicher weil es eine einfache überprüfung ist)
     if (housenumber_ <= 0 || housenumber_ >= 100) {
