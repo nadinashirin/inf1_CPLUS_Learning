@@ -10,6 +10,5 @@ add_executable(inf1_CPLUS_Learning
         students/student.h
         addressbook/addressbook.cpp
         addressbook/addressbook.h
-        findroot/findroot.cpp
-        findroot/findroot.h
+
 )
