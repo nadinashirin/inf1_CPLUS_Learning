@@ -28,6 +28,8 @@ class addressbook {
     std::string getstname() const;
     int gethousenumber() const;
 
+    // defautl constrcutor erstellen
+
     private:
     // sind nicht direkt ovn aussen zugreiffbar oder veränderbar
     std::string name_;
