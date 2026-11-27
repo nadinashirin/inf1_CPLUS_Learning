@@ -63,5 +63,5 @@ vcpkg_installed/
 
 # Test output & cache
 Testing/
-.cache/
-.idea/editor.xml
+.idea/
+cmake-build-*/

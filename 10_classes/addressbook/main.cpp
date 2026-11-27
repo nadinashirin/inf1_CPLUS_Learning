@@ -1,7 +1,7 @@
 #include <iostream>
 #include <cassert>
-#include "students/student.h"
-#include "addressbook/addressbook.h"
+#include "../students/student.h"
+#include "addressbook.h"
 #include <vector>
 #include <string>
 
