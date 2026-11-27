@@ -17,7 +17,8 @@ foreach(topic_dir ${TOPIC_DIRS})
     file(GLOB loose_files CONFIGURE_DEPENDS "${topic_dir}/*.cpp")
     foreach(src ${loose_files})
         get_filename_component(name "${src}" NAME_WE)
-        add_executable(${topic}_${name} "${src}")
+        add_executable(${topic}_${name} "${src}"
+                10_classes/students/student.cpp)
     endforeach()
 
     # b) Unterordner mit main.cpp -> ein Programm aus allen .cpp darin
@@ -30,6 +31,11 @@ foreach(topic_dir ${TOPIC_DIRS})
                     11_pointer/playlist/playlist.cpp
                     11_pointer/playlist/playlist.h
                     11_pointer/playlist/main.cpp
+                    11_pointer/wagen/wagen.cpp
+                    11_pointer/wagen/wagen.h
+                    11_pointer/wagen/main.cpp
+                    10_classes/students/student.cpp
+                    10_classes/students/student.cpp
             )
             target_include_directories(${topic}_${name} PRIVATE "${sub_dir}")
         endif()

@@ -1,6 +1,3 @@
-//
-// Created by Nadina Amsler on 21.11.2026.
-//
 
 #ifndef INF1_CPLUS_LEARNING_ADDRESSBOOK_H
 #define INF1_CPLUS_LEARNING_ADDRESSBOOK_H
