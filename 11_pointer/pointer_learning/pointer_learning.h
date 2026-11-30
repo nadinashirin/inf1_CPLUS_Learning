@@ -3,7 +3,7 @@
 #define INF1_CPLUS_LEARNING_PLAYLIST_H
 
 
-class playlist {
+class pointer_learning {
 };
 
 

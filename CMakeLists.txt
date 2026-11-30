@@ -28,6 +28,7 @@ foreach(topic_dir ${TOPIC_DIRS})
             get_filename_component(name "${sub_dir}" NAME)
             file(GLOB_RECURSE sub_src CONFIGURE_DEPENDS "${sub_dir}/*.cpp")
             add_executable(${topic}_${name} ${sub_src}
+<<<<<<< Updated upstream
                     11_pointer/playlist/playlist.cpp
                     11_pointer/playlist/playlist.h
                     11_pointer/playlist/main.cpp
@@ -36,6 +37,11 @@ foreach(topic_dir ${TOPIC_DIRS})
                     11_pointer/wagen/main.cpp
                     10_classes/students/student.cpp
                     10_classes/students/student.cpp
+=======
+                    11_pointer/pointer_learning/pointer_learning.cpp
+                    11_pointer/pointer_learning/pointer_learning.h
+                    11_pointer/pointer_learning/main.cpp
+>>>>>>> Stashed changes
             )
             target_include_directories(${topic}_${name} PRIVATE "${sub_dir}")
         endif()
