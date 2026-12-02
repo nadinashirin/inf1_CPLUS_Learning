@@ -38,3 +38,6 @@ heap
 2. funktion wird aufgerufen - im heap passiert noch nichts
 
      -> Ablauf step für step in Main - KOMMENTARE
+
+Weitere:
+    - Aliasing: 2 Pointer aber nur 1 Objekt

@@ -21,6 +21,20 @@ int* erstellen(int wert) // Funktion mit einem Pointer als Rückgabewert
     x hat immer noch die Adresse und zeigt auf den Speicher der 'mir' nicht mehr gehört = DANGLING POINTER*/
     x = nullptr; // keine Änderung im Heap, x ist aber kein Dangling Pointer mehr
 
+    // Aliasing
+    int* ptr1 = new int(42);   // legt EIN int mit Wert 42 auf dem Heap an, ptr1 speichert dessen Adresse
+    int* ptr2 = ptr1;          // kopiert nur die ADRESSE, nicht den Wert → beide zeigen auf dasselbe int
+    *ptr2 = 100;               // schreibt 100 an diese Adresse - wert wird überschrieben an dieser Adresse
+
+    // unabhängig
+    int* ptr3 = new int(*ptr1);  // neues int mit dem Wert 42
+    *ptr3 = 200;                 // ändert nur die Kopie
+
+    std::cout << *ptr2 << std::endl;
+    std::cout << *ptr1 << std::endl;
+
+    std::cout << *ptr3 << std::endl;
+
 
     return 0;
 }
