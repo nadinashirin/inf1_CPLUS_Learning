@@ -1,5 +1,4 @@
 
-#include "speicher.h"
 #include <iostream>
 
 // Funktion quadrat
