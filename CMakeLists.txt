@@ -4,7 +4,6 @@ project(inf1_CPLUS_Learning CXX)
 set(CMAKE_CXX_STANDARD 14)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# Alle Themenordner finden: 10_classes, 11_pointer, ...
 file(GLOB TOPIC_DIRS LIST_DIRECTORIES true "${CMAKE_SOURCE_DIR}/[0-9][0-9]_*")
 
 foreach(topic_dir ${TOPIC_DIRS})
