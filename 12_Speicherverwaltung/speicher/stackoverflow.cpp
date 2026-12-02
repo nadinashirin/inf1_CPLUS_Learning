@@ -1,4 +1,5 @@
 #include <iostream>
+#include <sys/resource.h>
 
 // klasse die eine Stackoverflow verursacht
 void test()

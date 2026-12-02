@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.3)
+cmake_minimum_required(VERSION 3.20)
 project(inf1_CPLUS_Learning CXX)
 
 set(CMAKE_CXX_STANDARD 14)
@@ -13,39 +13,28 @@ foreach(topic_dir ${TOPIC_DIRS})
     endif()
     get_filename_component(topic "${topic_dir}" NAME)
 
-    # a) Lose .cpp-Dateien direkt im Themenordner -> je ein Programm
-    file(GLOB loose_files CONFIGURE_DEPENDS "${topic_dir}/*.cpp")
-    foreach(src ${loose_files})
-        get_filename_component(name "${src}" NAME_WE)
-        add_executable(${topic}_${name} "${src}"
-                10_classes/students/student.cpp)
-    endforeach()
-
-    # b) Unterordner mit main.cpp -> ein Programm aus allen .cpp darin
     file(GLOB sub_dirs LIST_DIRECTORIES true "${topic_dir}/*")
     foreach(sub_dir ${sub_dirs})
-        if(IS_DIRECTORY "${sub_dir}" AND EXISTS "${sub_dir}/main.cpp")
-            get_filename_component(name "${sub_dir}" NAME)
+        if(NOT IS_DIRECTORY "${sub_dir}")
+            continue()
+        endif()
+        get_filename_component(name "${sub_dir}" NAME)
+
+        if(EXISTS "${sub_dir}/main.cpp")
+            # a) Ordner mit main.cpp -> ein Programm aus allen .cpp darin
             file(GLOB_RECURSE sub_src CONFIGURE_DEPENDS "${sub_dir}/*.cpp")
-            add_executable(${topic}_${name} ${sub_src}
-<<<<<<< Updated upstream
-                    11_pointer/playlist/playlist.cpp
-                    11_pointer/playlist/playlist.h
-                    11_pointer/playlist/main.cpp
-                    11_pointer/wagen/wagen.cpp
-                    11_pointer/wagen/wagen.h
-                    11_pointer/wagen/main.cpp
-                    10_classes/students/student.cpp
-                    10_classes/students/student.cpp
-=======
-                    11_pointer/pointer_learning/pointer_learning.cpp
-                    11_pointer/pointer_learning/pointer_learning.h
-                    >>>>>>> Stashed changes
-                    12_Speicherverwaltung/speicher/speicher.cpp
-                    12_Speicherverwaltung/speicher/stackoverflow.cpp
-                    12_Speicherverwaltung/speicher/heap.cpp
-            )
+            add_executable(${topic}_${name} ${sub_src})
             target_include_directories(${topic}_${name} PRIVATE "${sub_dir}")
+        else()
+            # b) Ordner ohne main.cpp -> jede .cpp mit eigener main() ist ein Programm
+            file(GLOB loose_files CONFIGURE_DEPENDS "${sub_dir}/*.cpp")
+            foreach(src ${loose_files})
+                file(READ "${src}" content)
+                if(content MATCHES "int[ \t\r\n]+main[ \t]*\\(")
+                    get_filename_component(prog "${src}" NAME_WE)
+                    add_executable(${topic}_${name}_${prog} "${src}")
+                endif()
+            endforeach()
         endif()
     endforeach()
 endforeach()
