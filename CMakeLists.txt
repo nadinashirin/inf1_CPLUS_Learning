@@ -43,6 +43,7 @@ foreach(topic_dir ${TOPIC_DIRS})
                     >>>>>>> Stashed changes
                     12_Speicherverwaltung/speicher/speicher.cpp
                     12_Speicherverwaltung/speicher/stackoverflow.cpp
+                    12_Speicherverwaltung/speicher/heap.cpp
             )
             target_include_directories(${topic}_${name} PRIVATE "${sub_dir}")
         endif()
