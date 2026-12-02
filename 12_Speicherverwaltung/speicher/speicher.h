@@ -1,0 +1,11 @@
+
+#ifndef INF1_CPLUS_LEARNING_SPEICHER_H
+#define INF1_CPLUS_LEARNING_SPEICHER_H
+
+
+class speicher
+{
+};
+
+
+#endif //INF1_CPLUS_LEARNING_SPEICHER_H
