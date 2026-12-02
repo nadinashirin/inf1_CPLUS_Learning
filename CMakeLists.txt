@@ -42,7 +42,7 @@ foreach(topic_dir ${TOPIC_DIRS})
                     11_pointer/pointer_learning/pointer_learning.h
                     >>>>>>> Stashed changes
                     12_Speicherverwaltung/speicher/speicher.cpp
-                    12_Speicherverwaltung/speicher/speicher.h
+                    12_Speicherverwaltung/speicher/stackoverflow.cpp
             )
             target_include_directories(${topic}_${name} PRIVATE "${sub_dir}")
         endif()

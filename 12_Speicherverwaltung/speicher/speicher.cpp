@@ -18,7 +18,7 @@ int main()
     int * p = &a; // bekommt die Adresse von (var in Stack (8Bytes) -> Pointer haben nicht 4 Bytes
 
     // zurück aus Funktion
-    // b bekommt den Wert erg der berechnet wurde
+    // b bekommt den Wert (erg) der berechnet wurde
     int b = quadrat (a); // Aufruf von quadrat -> legt Rücksprungadresse in STACK damit CPU weis wohin sie zurückkehren muss
     // zu funktion
 
@@ -27,4 +27,4 @@ int main()
     std::cout << b << std::endl; // Ausgabe
 
     return 0;
-}
+} // Ende der Lebensdauer
