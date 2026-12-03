@@ -3,7 +3,6 @@
  
  
 
----
 The course covers foundational programming concepts, and provides an introduction to C++: data types, expressions and statements, (limits of) computer arithmetic, control-flow, functions, arrays and containers, structural types, class, encapsulation; references, pointers, constness, memory management. All introduced concepts are applied and exercised.
 
 
